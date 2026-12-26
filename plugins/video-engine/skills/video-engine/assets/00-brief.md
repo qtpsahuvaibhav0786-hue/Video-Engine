@@ -1,0 +1,21 @@
+# Video brief
+
+- **Channel:**
+- **Topic:**
+- **Main question the video answers:**
+- **Audience:**
+- **Language:**
+- **Target length:**
+- **Do I already have a script?** No
+- **On camera or faceless:** Faceless
+- **Visual style:** (leave empty to get suggestions in step 7)
+- **Voice:** (own recording / AI voice from my own sample / stock AI voice)
+- **Who edits:** (Claude Code / my human editor)
+- **Budget for tools and assets:**
+- **Platforms:** YouTube, Facebook, Instagram
+- **Number of Shorts and Reels:** 3
+- **Publish date:**
+- **Must include:**
+- **Must avoid:**
+- **Useful links:**
+- **YouTube videos I admire or want to beat:**

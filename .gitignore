@@ -1,0 +1,11 @@
+# Video projects do not belong in the skill repository
+/videos/
+/ideas/
+/lessons.md
+*.mp4
+*.mov
+*.wav
+*.mp3
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "name": "video-engine-marketplace",
+  "description": "Video Engine: a 14-step YouTube explainer video workflow",
+  "owner": {
+    "name": "Vaibhav Sahu"
+  },
+  "plugins": [
+    {
+      "name": "video-engine",
+      "source": "./plugins/video-engine",
+      "description": "Topic, script, review, storyboard, audio, render, upload details, Shorts and Reels, one step per chat"
+    }
+  ]
+}

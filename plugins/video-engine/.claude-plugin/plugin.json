@@ -1,0 +1,8 @@
+{
+  "name": "video-engine",
+  "version": "1.0.0",
+  "description": "A 14-step YouTube explainer video workflow, one step per chat, checked against rival videos.",
+  "author": {
+    "name": "Vaibhav Sahu"
+  }
+}
